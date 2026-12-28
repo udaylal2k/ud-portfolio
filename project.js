@@ -60,8 +60,13 @@ const projects = {
       ['Jewellery', 'A separate film puts the jewellery and its detail first. The original full-resolution file is used here without a second compression pass.'],
       ['A lighter production approach', 'Reference, styling and product cues guide the generation. Each piece is reviewed for continuity, material feel and product clarity before it is used.']
     ],
-    visual: `<div class="fashion-film-grid"><div><h2>Saree film</h2><video controls playsinline preload="metadata" poster="saree-poster.jpg"><source src="https://github.com/udaylal2k/ud-portfolio/releases/download/portfolio-media-2026-12-28/saree-chair.mp4" type="video/mp4"></video></div><div><h2>Jewellery film</h2><video controls playsinline preload="metadata" poster="jewellery-poster.jpg"><source src="https://github.com/udaylal2k/ud-portfolio/releases/download/portfolio-media-2026-12-28/jewellery.mp4" type="video/mp4"></video></div></div>`,
-    links: [['Watch the saree reference', 'https://www.youtube.com/watch?v=LC9D66nYb-o'], ['Watch the jewellery reference', 'https://www.youtube.com/watch?v=-fLmIkiU7XU&t=3s']]
+    visual: `<div class="fashion-film-grid">
+      <article class="fashion-film-card"><h2>Film 01 · Saree</h2><video autoplay muted loop playsinline controls preload="metadata" poster="saree-poster.jpg"><source src="https://github.com/udaylal2k/ud-portfolio/releases/download/portfolio-media-2026-12-28/saree-chair.mp4" type="video/mp4"></video></article>
+      <article class="fashion-film-card"><h2>Film 02 · Jewellery</h2><video autoplay muted loop playsinline controls preload="metadata" poster="jewellery-poster.jpg"><source src="https://github.com/udaylal2k/ud-portfolio/releases/download/portfolio-media-2026-12-28/jewellery.mp4" type="video/mp4"></video></article>
+      <article class="fashion-film-card"><h2>Film 03 · YouTube</h2><iframe class="fashion-film-embed" src="https://www.youtube-nocookie.com/embed/LC9D66nYb-o?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=LC9D66nYb-o&amp;controls=0&amp;playsinline=1&amp;rel=0&amp;start=0" title="Jewellery video by Moh Maaya Media, video 1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></article>
+      <article class="fashion-film-card"><h2>Film 04 · YouTube</h2><iframe class="fashion-film-embed" src="https://www.youtube-nocookie.com/embed/-fLmIkiU7XU?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=-fLmIkiU7XU&amp;controls=0&amp;playsinline=1&amp;rel=0&amp;start=3" title="Jewellery video by Moh Maaya Media, video 2" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></article>
+    </div>`,
+    links: [['Open YouTube video 01', 'https://www.youtube.com/watch?v=LC9D66nYb-o'], ['Open YouTube video 02', 'https://www.youtube.com/watch?v=-fLmIkiU7XU&t=3s']]
   },
   'ai-audits': {
     name: 'AI search audits', type: 'Research · Strategy · Implementation',

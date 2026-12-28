@@ -3,134 +3,164 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About — Uday Lal Archive</title>
+  <title>About · Uday Lal</title>
+  <meta name="description" content="Background, experience, capabilities, and tools of Uday Lal, based in Bangalore.">
+  <meta name="theme-color" content="#f8f7f4">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
     <div class="wrap nav-row">
-      <div class="nav-left">
-        <a href="index.html" class="brand-pill">
-          <span>Archive</span>
-          <svg width="26" height="22" viewBox="0 0 28 24" fill="none" aria-hidden="true">
-            <path d="M3 10L7 4H21L25 10V21H3V10Z" fill="#e8dec5" stroke="#1f1b16" stroke-width="1.6"/>
-            <path d="M6 10V6H12L13.5 8H22V10" fill="#7ba57b" stroke="#1f1b16" stroke-width="1.4"/>
-            <path d="M3 10H25" stroke="#1f1b16" stroke-width="1.6"/>
-            <rect x="11" y="14" width="6" height="2.4" rx="1" fill="#1f1b16"/>
-          </svg>
-        </a>
+      <a class="skip-link" href="#top">Skip to content</a>
+      <a href="index.html" class="brand" aria-label="Uday Lal home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Uday Lal</span>
+      </a>
+      <div class="nav-right">
         <nav class="nav-links" aria-label="Main navigation">
-          <a href="index.html" class="nav-link"><span class="nav-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span>Home</span></a>
-          <a href="about.html" class="nav-link active"><span class="nav-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.8 3.1-6.5 7-6.5s7 2.7 7 6.5"/></svg></span><span>About</span></a>
-          <a href="projects.html" class="nav-link"><span class="nav-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M8 6V4h8v2"/><path d="M3 11h18"/></svg></span><span>Projects</span></a>
-          <a href="contact.html" class="nav-link"><span class="nav-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L9.1 11a16 16 0 0 0 3.9 3.9l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg></span><span>Contact</span></a>
+          <a href="projects.html" class="nav-link">Work</a>
+          <a href="about.html" class="nav-link active" aria-current="page">About</a>
+          <a href="contact.html" class="nav-link">Contact</a>
         </nav>
+        <a href="mailto:udaylal2005@gmail.com" data-copy="udaylal2005@gmail.com" class="btn btn-primary btn-sm">Email me</a>
       </div>
-      <div class="social-pill">
-        <a href="mailto:udaylal2005@gmail.com" class="social-btn mail">@</a>
-        <a href="tel:+919755824258" class="social-btn phone"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L9.1 11a16 16 0 0 0 3.9 3.9l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg></a>
-        <a href="contact.html" class="social-btn in">in</a>
-      </div>
-      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">Menu</button>
     </div>
   </header>
 
-  <main>
-    <section class="wrap">
-      <div class="page-hero">
-        <span class="crumb">/ Get to know me</span>
-        <h1>About Uday</h1>
-        <p>I take an idea from the first sentence to the thing that ships — across campaigns, packaging, creator collabs, AI systems, and web tools.</p>
+  <div class="mobile-menu" id="mobile-menu">
+    <nav aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Work</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a href="contact.html" class="btn btn-primary">Send an inquiry</a>
+      <span class="mono" style="font-size:12px;color:var(--muted);" data-ist-clock>Bangalore, IST</span>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="page-crumb">About / Uday Lal</div>
+        <h1>Builder across brand, content, and AI tools</h1>
+        <p>Two years shipping for live brands instead of sitting exams. Based in Bangalore, available for freelance sprints and full-time roles.</p>
       </div>
     </section>
 
-    <section class="section wrap-inner reveal">
-      <div class="section-heading"><h2>My story</h2></div>
-      <div class="about-grid">
-        <div>
-          <p class="about-role">Available for freelance &amp; full-time</p>
-          <p class="about-years">Bangalore, India · Remote</p>
-          <p class="about-clock" id="ist-clock">Mon ~ 2:00 PM ~ IST</p>
-        </div>
-        <div class="about-statement" style="margin-bottom:0;">
-          Two years building for live brands instead of sitting exams. At The LIT School in Bangalore,
-          everything was assessed on real brand work — not textbooks. From launching my own gym-hygiene
-          brand and field activations to building internal operating systems, AI visibility audits, and
-          multi-agent pipelines at Think Tree Media, I care about work that actually runs and earns attention.
-        </div>
-      </div>
-    </section>
-
-    <section class="section wrap-inner reveal">
-      <div class="section-heading"><h2>Experience &amp; Education</h2></div>
-      <div class="list-table">
-        <div class="list-row">
-          <div class="list-tag">Internship</div>
-          <div class="list-body"><strong>Think Tree Media</strong> — AI Systems, Internal Tools &amp; Strategy (ThinkTree OS, Brand Agent, Tender Intelligence, AI Visibility/GEO Audits)</div>
-          <div class="list-meta">Completed Dec 2026</div>
-        </div>
-        <div class="list-row">
-          <div class="list-tag">Freelance</div>
-          <div class="list-body"><strong>AI UGC &amp; Local Growth</strong> — Shoot-free product &amp; model visuals for saree/jewellery brands (Higgsfield), plus local SEO &amp; website rewrites</div>
-          <div class="list-meta">Ongoing</div>
-        </div>
-        <div class="list-row">
-          <div class="list-tag">Education</div>
-          <div class="list-body"><strong>CreatorPreneur — The LIT School, Bangalore</strong> — Project-based program with no exams. Assessed entirely on work delivered to live brands.</div>
-          <div class="list-meta">2024 – 2026</div>
-        </div>
-        <div class="list-row">
-          <div class="list-tag">School</div>
-          <div class="list-body"><strong>Campion School, Bhopal</strong> — Science (PCM)</div>
-          <div class="list-meta">Until 2024</div>
+    <section class="section" style="border-top:0;">
+      <div class="wrap">
+        <div class="exp-grid">
+          <div>
+            <h2 class="section-title" style="font-size:28px;">Profile</h2>
+            <div class="monogram-card">
+              <div class="monogram-mark" aria-hidden="true">UL</div>
+              <div class="monogram-meta">
+                <strong>Uday Lal</strong>
+                <span data-ist-clock>Bangalore, IST</span>
+              </div>
+            </div>
+          </div>
+          <div style="font-size:16px;line-height:1.75;color:var(--secondary);max-width:60ch;">
+            <p style="margin:0 0 16px;color:var(--ink);">At The LIT School in Bangalore, every term was graded on real brand deliverables rather than written exams.</p>
+            <p style="margin:0 0 16px;">Since 2024, I have worked across packaging concepts, creator campaigns, offline activations, conversion websites, local search rewrites, and shoot-free AI production.</p>
+            <p style="margin:0;">During my internship at Think Tree Media (completed December 2026), I expanded into internal operating dashboards, multi-agent research pipelines, and AI search visibility audits for client brands.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section wrap-inner reveal">
-      <div class="section-heading"><h2>What I do</h2></div>
-      <div class="list-table">
-        <div class="list-row"><div class="list-tag">Strategy</div><div class="list-body">Campaign concepting, content ideation, hooks and formats, positioning, go-to-market</div><div class="list-meta">01</div></div>
-        <div class="list-row"><div class="list-tag">Brand</div><div class="list-body">Identity direction, packaging, product concepting, naming</div><div class="list-meta">02</div></div>
-        <div class="list-row"><div class="list-tag">Creators</div><div class="list-body">Sourcing, briefing and running influencer campaigns end to end</div><div class="list-meta">03</div></div>
-        <div class="list-row"><div class="list-tag">AI</div><div class="list-body">Higgsfield, AI-generated UGC, prompt-led builds with Claude, multi-agent pipelines</div><div class="list-meta">04</div></div>
-        <div class="list-row"><div class="list-tag">Build</div><div class="list-body">Websites, dashboards and internal tools, Figma</div><div class="list-meta">05</div></div>
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head" style="margin-bottom:32px;">
+          <h2 class="section-title" style="font-size:28px;">Experience and education</h2>
+        </div>
+        <div class="timeline-row">
+          <div>
+            <div class="timeline-title">Think Tree Media</div>
+            <div class="timeline-desc">AI systems, internal tools, and strategy (ThinkTree OS, brand RAG agent, procurement pipeline, AI visibility/GEO audits)</div>
+          </div>
+          <div class="timeline-date">Completed Dec 2026</div>
+        </div>
+        <div class="timeline-row">
+          <div>
+            <div class="timeline-title">Freelance</div>
+            <div class="timeline-desc">AI UGC stills and video for saree and jewellery labels (Higgsfield), plus local SEO and website rewrites</div>
+          </div>
+          <div class="timeline-date">Ongoing</div>
+        </div>
+        <div class="timeline-row">
+          <div>
+            <div class="timeline-title">CreatorPreneur · The LIT School, Bangalore</div>
+            <div class="timeline-desc">Project-based program with no exams, assessed entirely on work delivered to live brands</div>
+          </div>
+          <div class="timeline-date">2024 to 2026</div>
+        </div>
+        <div class="timeline-row">
+          <div>
+            <div class="timeline-title">Campion School, Bhopal</div>
+            <div class="timeline-desc">Science (PCM)</div>
+          </div>
+          <div class="timeline-date">Until 2024</div>
+        </div>
       </div>
     </section>
 
-    <section class="wrap reveal">
-      <div class="cta-band">
-        <p class="cta-eyebrow">Next step</p>
-        <h2>Want to work together?</h2>
-        <p>Available for freelance projects and full-time roles.</p>
-        <a href="contact.html" class="btn btn-blue">Let's talk</a>
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head" style="margin-bottom:32px;">
+          <h2 class="section-title" style="font-size:28px;">Tools I use</h2>
+        </div>
+        <div class="tool-grid">
+          <div class="tool-card">
+            <h3>Brand and design</h3>
+            <p>Figma, packaging dielines, deck design, conversion page layout</p>
+          </div>
+          <div class="tool-card">
+            <h3>AI and automation</h3>
+            <p>Claude, Higgsfield, multi-agent pipelines, RAG knowledge systems</p>
+          </div>
+          <div class="tool-card">
+            <h3>Web and search</h3>
+            <p>HTML, CSS, JavaScript, GitHub Pages, technical SEO, JSON-LD, GEO audits</p>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer wrap-inner">
-    <div class="footer-bar" aria-hidden="true"></div>
-    <div class="footer-top">
-      <div class="footer-pills">
-        <a href="about.html" class="footer-pill about">About</a>
-        <a href="projects.html" class="footer-pill projects">Projects</a>
-        <a href="contact.html" class="footer-pill contact">Contact</a>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cta">
+        <div>
+          <h2>Start a project or role conversation</h2>
+          <div class="footer-contact-lines">
+            <a href="mailto:udaylal2005@gmail.com" data-copy="udaylal2005@gmail.com">udaylal2005@gmail.com</a>
+            <a href="tel:+919755824258">+91 97558 24258</a>
+          </div>
+        </div>
+        <a href="contact.html" class="btn btn-accent btn-arrow">
+          <span>Send an inquiry</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
       </div>
-      <p class="footer-tagline">Building campaigns, products, and AI tools with clarity, curiosity, and a little personality.</p>
-    </div>
-    <div class="footer-wordmark"><span>Archive</span></div>
-    <div>
-      <p class="footer-email-label">Email me</p>
-      <a href="mailto:udaylal2005@gmail.com" data-copy="udaylal2005@gmail.com" class="footer-email">udaylal2005@gmail.com</a>
-    </div>
-    <div class="footer-bottom">
-      <span>© Uday Lal 2026</span>
-      <span>Bangalore, India · Remote</span>
+      <div class="footer-bottom">
+        <span>© Uday Lal 2026 · Bangalore, India</span>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Work</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
     </div>
   </footer>
+
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="app.js"></script>
 </body>

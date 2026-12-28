@@ -1,15 +1,14 @@
-# Uday Lal — Portfolio (`ud-portfolio`)
+# Uday Lal Portfolio
 
-Draft v1 portfolio inspired by the Archive Framer layout (`https://large-decade-958828.framer.app/`), built with Uday Lal's resume details (`Uday-Lal-Resume.pdf`).
+Personal portfolio built in plain HTML, CSS, and JavaScript using Poppins (`400`/`500`/`600`) paired with IBM Plex Mono for tabular metadata.
+
+Redesigned with the `design-taste-frontend` and `unslop` (by Damir Sokolovsky, [@heydamir](https://x.com/heydamir), CC BY 4.0) workflows: warm paper neutral ramp, single vermilion accent, equal content edges, zero decorative gradients or glows, and coded product/project artifacts.
 
 ## Pages
-- `index.html` — Archive hero, About me, Featured work, What I do, CTA, Footer
-- `about.html` — Story, Think Tree Media internship, freelance work, education
-- `projects.html` — Filterable directory of all 12 resume projects (ready for final bucketed Think Tree + personal project list)
-- `contact.html` — Email, phone, Bangalore/Remote status, mailto inquiry form
 
-## Next updates pending Uday's review
-1. Confirm final project buckets (keep / remove / group Think Tree internship + personal builds).
-2. Add personal portrait photo for the About polaroid card + real screenshots/visuals for featured project cards.
-3. Add LinkedIn / X / Instagram URLs.
-4. Connect to GitHub repo `udaylal2k/ud-portfolio` and deploy to GitHub Pages.
+- `index.html` — Hero with ThinkTree OS preview, four selected case studies, capabilities dark band, background timeline, and contact closing band
+- `projects.html` — Filterable directory of all 12 resume projects
+- `about.html` — Profile, Think Tree Media + LIT School timeline, and tools
+- `contact.html` — Direct contact details and validated `mailto:` inquiry form
+
+Live site: https://udaylal2k.github.io/ud-portfolio/

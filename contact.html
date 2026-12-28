@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Uday Lal Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <div class="nav-left">
+        <a href="index.html" class="brand-pill">
+          <span>Archive</span>
+          <svg width="26" height="22" viewBox="0 0 28 24" fill="none" aria-hidden="true">
+            <path d="M3 10L7 4H21L25 10V21H3V10Z" fill="#e8dec5" stroke="#1f1b16" stroke-width="1.6"/>
+            <path d="M6 10V6H12L13.5 8H22V10" fill="#7ba57b" stroke="#1f1b16" stroke-width="1.4"/>
+            <path d="M3 10H25" stroke="#1f1b16" stroke-width="1.6"/>
+            <rect x="11" y="14" width="6" height="2.4" rx="1" fill="#1f1b16"/>
+          </svg>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html" class="nav-link"><span class="nav-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span>Home</span></a>
+          <a href="about.html" class="nav-link"><span class="nav-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.8 3.1-6.5 7-6.5s7 2.7 7 6.5"/></svg></span><span>About</span></a>
+          <a href="projects.html" class="nav-link"><span class="nav-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M8 6V4h8v2"/><path d="M3 11h18"/></svg></span><span>Projects</span></a>
+          <a href="contact.html" class="nav-link active"><span class="nav-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L9.1 11a16 16 0 0 0 3.9 3.9l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg></span><span>Contact</span></a>
+        </nav>
+      </div>
+      <div class="social-pill">
+        <a href="mailto:udaylal2005@gmail.com" class="social-btn mail">@</a>
+        <a href="tel:+919755824258" class="social-btn phone"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L9.1 11a16 16 0 0 0 3.9 3.9l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg></a>
+        <a href="contact.html" class="social-btn in">in</a>
+      </div>
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap">
+      <div class="page-hero">
+        <span class="crumb">/ Let's talk</span>
+        <h1>Contact</h1>
+        <p>Have a project, role, or weird idea in mind? Let's make something thoughtful, useful, and worth shipping.</p>
+      </div>
+    </section>
+
+    <section class="section wrap-inner">
+      <div class="contact-grid">
+        <div class="info-card" style="gap:24px;padding:30px;">
+          <div>
+            <div class="info-label">Call</div>
+            <a href="tel:+919755824258" class="info-value" style="font-size:20px;">+91 97558 24258</a>
+          </div>
+          <div>
+            <div class="info-label">Email me</div>
+            <a href="mailto:udaylal2005@gmail.com" data-copy="udaylal2005@gmail.com" class="info-value email" style="font-size:20px;">udaylal2005@gmail.com</a>
+          </div>
+          <div>
+            <div class="info-label">Base</div>
+            <div class="info-value">Bangalore, India · Open to remote</div>
+          </div>
+          <div>
+            <div class="info-label">Local time</div>
+            <div class="info-value" id="ist-clock">Mon ~ 2:00 PM ~ IST</div>
+          </div>
+        </div>
+
+        <form class="contact-card" id="contact-form">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="+91 ...">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@company.com" required>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me what you're building..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-blue" style="width:100%;">Send inquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap-inner">
+    <div class="footer-bar" aria-hidden="true"></div>
+    <div class="footer-top">
+      <div class="footer-pills">
+        <a href="about.html" class="footer-pill about">About</a>
+        <a href="projects.html" class="footer-pill projects">Projects</a>
+        <a href="contact.html" class="footer-pill contact">Contact</a>
+      </div>
+      <p class="footer-tagline">Building campaigns, products, and AI tools with clarity, curiosity, and a little personality.</p>
+    </div>
+    <div class="footer-wordmark"><span>Archive</span></div>
+    <div>
+      <p class="footer-email-label">Email me</p>
+      <a href="mailto:udaylal2005@gmail.com" data-copy="udaylal2005@gmail.com" class="footer-email">udaylal2005@gmail.com</a>
+    </div>
+    <div class="footer-bottom">
+      <span>© Uday Lal 2026</span>
+      <span>Bangalore, India · Remote</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

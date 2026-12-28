@@ -53,7 +53,7 @@ const projects = {
   'ai-video': {
     name: 'AI fashion films', type: 'Creative production · Saree and jewellery',
     title: 'Let the fabric and detail hold the frame.',
-    intro: 'Two AI-assisted fashion films built around product presence: one follows the drape and movement of a saree, the other gives jewellery the close attention it needs.',
+    intro: 'Four vertical video pieces for saree and jewellery labels. Two AI-assisted films put fabric movement and product detail at the centre, alongside the two videos you selected for this page.',
     role: 'Creative direction and AI-assisted video production',
     sections: [
       ['Saree', 'The film focuses on the way the fabric falls and moves. Its vertical frame is kept intact so the material reads as it did in the original video.'],

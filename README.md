@@ -1,14 +1,14 @@
 # Uday Lal Portfolio
 
-Personal portfolio built in plain HTML, CSS, and JavaScript using Poppins (`400`/`500`/`600`) paired with IBM Plex Mono for tabular metadata.
-
-Redesigned with the `design-taste-frontend` and `unslop` (by Damir Sokolovsky, [@heydamir](https://x.com/heydamir), CC BY 4.0) workflows: warm paper neutral ramp, single vermilion accent, equal content edges, zero decorative gradients or glows, and coded product/project artifacts.
+Personal portfolio built with plain HTML, CSS, and JavaScript. The visual direction borrows the clear search-first structure of Me Online and uses custom layouts, copy, and CSS-built project placeholders.
 
 ## Pages
 
-- `index.html` — Hero with ThinkTree OS preview, four selected case studies, capabilities dark band, background timeline, and contact closing band
-- `projects.html` — Filterable directory of all 12 resume projects
-- `about.html` — Profile, Think Tree Media + LIT School timeline, and tools
-- `contact.html` — Direct contact details and validated `mailto:` inquiry form
+- `index.html` — portfolio home, search, featured work, and contact paths
+- `projects.html` — searchable project index with image and portrait placeholders
+- `about.html` — background and experience
+- `contact.html` — contact details and email draft form
+
+Project images and the portrait are intentionally placeholders until Uday selects which work to feature.
 
 Live site: https://udaylal2k.github.io/ud-portfolio/

@@ -1,6 +1,325 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Uday Lal — Creative portfolio</title><meta name="description" content="Uday Lal's work across brands, campaigns, product ideas, and digital tools."><meta name="theme-color" content="#fff"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=20261228-13"></head><body class="ref-home">
-<header class="ref-nav"><nav class="ref-tabs" aria-label="Main"><a class="current" href="index.html"><i class="tab-blue">H</i>Home</a><a href="projects.html"><i class="tab-red">W</i>Work</a><a href="about.html"><i class="tab-purple">A</i>About</a><a href="about.html#experience"><i class="tab-green">R</i>Resume</a></nav><div class="ref-nav-right"><a href="contact.html">Contact</a><a href="projects.html">Gallery</a><button class="ref-grid-button" aria-label="Explore links" type="button">⠿</button><a class="ref-avatar" href="about.html" aria-label="About Uday">U</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button></div></header>
-<div class="mobile-menu" id="mobile-menu"><a href="index.html">Home</a><a href="projects.html">Work</a><a href="about.html">About</a><a href="about.html#experience">Resume</a><a href="contact.html">Contact</a></div>
-<main><section class="ref-hero"><div class="ref-hero-content"><h1>Uday Lal</h1><label class="ref-search" for="portfolio-search"><span aria-hidden="true">⌕</span><input id="portfolio-search" type="search" placeholder="Search projects, ideas..." autocomplete="off"><kbd>Ctrl + K</kbd></label><div class="ref-hero-actions"><a href="projects.html" class="ref-action"><span class="ref-action-icon grid-icon">▦</span><span><strong>Explore my work</strong><small>Projects, campaigns, product ideas</small></span></a><a href="contact.html" class="ref-action"><span class="ref-action-icon phone-icon">⌕</span><span><strong>Let’s work together</strong><small>Book a call, email, or hire me</small></span></a></div><div class="ref-brands"><a href="project.html?id=thinktree"><span class="brand-circle brand-one">T</span><small>ThinkTree</small></a><a href="project.html?id=lotto"><span class="brand-circle brand-two">L</span><small>Lotto</small></a><a href="project.html?id=fin"><span class="brand-circle brand-three">f.</span><small>fin.</small></a><a href="project.html?id=khel"><span class="brand-circle brand-four">K</span><small>Khel</small></a></div></div><div class="ref-framer-mark">Uday Lal · Portfolio</div></section>
-<section class="ref-home-lower"><div class="ref-lower-inner"><p class="eyebrow">A selection of work</p><h2>Ideas, made real.</h2><div class="home-mini-grid"><a href="project.html?id=thinktree">ThinkTree OS <span>Internal product ↗</span></a><a href="project.html?id=lotto">Lotto <span>Creator marketing ↗</span></a><a href="project.html?id=fin">fin. <span>Product and brand ↗</span></a><a href="project.html?id=khel">Khel <span>Product concept ↗</span></a><a href="project.html?id=ai-video">AI video <span>Saree and jewellery ↗</span></a><a href="project.html?id=ai-audits">AI audits <span>Search visibility ↗</span></a></div></div></section></main>
-<footer class="site-footer"><div class="section-wrap footer-inner"><a class="wordmark" href="index.html"><span class="mark">U</span><span>Uday Lal</span></a><span>Bangalore, India · <span data-ist-clock>IST</span></span><nav><a href="projects.html">Work</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><a href="mailto:udaylal2005@gmail.com">Email ↗</a></div></footer><div class="toast" id="toast" role="status" aria-live="polite"></div><script src="app.js?v=20261228-13"></script></body></html>
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="tonal" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Uday Lal: brand, product and AI portfolio in Bangalore</title>
+<meta name="description" content="Brand strategy, packaging, creator campaigns, AI video and search audits built for live brands by Uday Lal in Bangalore.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Uday Lal: brand, product and AI portfolio in Bangalore">
+<meta property="og:description" content="Six projects across packaging, creator campaigns, AI video, search audits and internal tools.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f4efe5">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400..700&family=Libre+Franklin:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<link rel="stylesheet" href="site.css">
+<style>
+:root {
+  --p-bg: #f4efe5; --p-surface: #e7dfcf; --p-ink: #29251e; --p-muted: #675e51;
+  --p-accent: #8c6418; --p-accent-ink: #ffffff; --p-action: #8c6418; --p-action-ink: #ffffff;
+  --p-inv-bg: #29251e; --p-inv-surface: #35312a; --p-inv-ink: #f4efe5; --p-inv-muted: #a09b92;
+  --p-inv-accent: #f4efe5; --p-inv-accent-ink: #29251e; --p-inv-action: #f4efe5; --p-inv-action-ink: #29251e;
+  --font-display: "Source Serif 4", Georgia, serif;
+  --font-text: "Libre Franklin", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
+  --display-tracking-xl: -0.026em;
+  --ly-scale: 1;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+</head>
+<body>
+<!-- type: service
+     deal: hero split, nav nav-split, close close-photo, footer footer-columns, rhythm space, buttons tonal, mark dots
+     moments: pinned-chapters (#process), word-highlight (#approach) -->
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span>Uday Lal</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item">
+        <a class="nav__link" href="#work">Work <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <a class="menu-card span-3" href="project.html?id=fin">
+              <div class="panel"><img class="frame__img" src="fin-canva-page-20.jpg" width="970" height="545" loading="lazy" alt="fin. gym towel packaging and hang-tag presentation"></div>
+              <span class="t-card">fin.</span>
+              <span class="t-small muted">Magnetic gym towel and packaging</span>
+            </a>
+            <a class="menu-card span-3" href="project.html?id=thinktree">
+              <div class="panel"><img class="frame__img" src="thinktree-overview.png" width="1470" height="722" loading="lazy" alt="ThinkTree OS founder dashboard weekly overview"></div>
+              <span class="t-card">ThinkTree OS</span>
+              <span class="t-small muted">Agency operations dashboard</span>
+            </a>
+            <a class="menu-card span-3" href="project.html?id=ai-video">
+              <div class="panel"><img class="frame__img" src="media/ai-mirror-poster.jpg" width="714" height="1280" loading="lazy" alt="Candlelight mirror jewellery and saree film still"></div>
+              <span class="t-card">AI fashion videos</span>
+              <span class="t-small muted">Four shoot-free brand films</span>
+            </a>
+            <a class="menu-card span-3" href="project.html?id=ai-audits">
+              <div class="panel"><img class="frame__img" src="audit-sai-results.jpg" width="1600" height="900" loading="lazy" alt="Sai Teerth AI search visibility benchmark slide"></div>
+              <span class="t-card">AI search audits</span>
+              <span class="t-small muted">Three brand visibility studies</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#process">Process</a></div>
+      <div class="nav__item"><a class="nav__link" href="#about">About</a></div>
+      <div class="nav__item"><a class="nav__link" href="#enquire">Brief</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#enquire">Send a brief</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="hero-text grid hero__grid">
+        <div class="hero__text span-5">
+          <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Bangalore · Open to roles and freelance</p>
+          <h1 id="hero-h">Brand, product and AI work from Bangalore</h1>
+          <p class="hero__lead">Six projects shipped for real brands, covering physical packaging, creator campaigns, AI video, search audits and internal tools.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#enquire">Send a brief<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            <a class="btn btn--secondary" href="#work">See selected work</a>
+          </div>
+        </div>
+        <div class="hero__media span-6 start-7">
+          <img src="khel-box.png" srcset="media/khel-box-800.jpg 800w, khel-box.png 1254w" sizes="(max-width: 639px) 342px, 628px" width="1254" height="1254" alt="Khel Rajasthan Collection cultural toy box on sandstone" fetchpriority="high" data-source="client" data-subject="Khel Rajasthan Collection box">
+          <div class="ly-float">
+            <div class="ly-float__row"><span class="ly-live">Selected work</span><span>2024 to 2026</span></div>
+            <div class="ly-float__title">6 shipped case studies</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section g2 g2m" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head section-head--row">
+          <div>
+            <h2 id="work-h">Selected work. <span class="muted">Six projects, built to run.</span></h2>
+          </div>
+          <a class="link" href="projects.html">Open full archive</a>
+        </div>
+        <div class="grid">
+          <a class="tile span-4" href="project.html?id=fin">
+            <div class="tile__media tile__media--contain tile__media--fin"><img src="fin-canva-page-20.jpg" width="970" height="545" alt="fin. shark-fin gym towel box and kraft hang tag" loading="lazy"></div>
+            <div class="tile__head"><h3>fin. gym towel product</h3><span class="tile__price">Packaging</span></div>
+            <p>Magnetic gym towel with shark-fin pack, reusable tag and bundle SKUs.</p>
+          </a>
+          <a class="tile span-4" href="project.html?id=khel">
+            <div class="tile__media"><img src="khel-palace.png" srcset="media/khel-palace-800.jpg 800w, khel-palace.png 1254w" sizes="(max-width: 639px) 165px, 410px" width="1254" height="1254" alt="Khel wooden Rajasthan palace playset with painted figures and camel" loading="lazy"></div>
+            <div class="tile__head"><h3>Khel Rajasthan product</h3><span class="tile__price">Brand</span></div>
+            <p>Collectible wooden toy sets bringing regional Indian architecture into play.</p>
+          </a>
+          <a class="tile span-4" href="project.html?id=thinktree">
+            <div class="tile__media tile__media--contain tile__media--thinktree"><img src="thinktree-overview.png" width="1470" height="722" alt="ThinkTree OS weekly overview showing 602 logged tasks across 40 projects" loading="lazy"></div>
+            <div class="tile__head"><h3>ThinkTree OS product</h3><span class="tile__price">Dashboard</span></div>
+            <p>Internal agency view tracking 602 weekly tasks across 40 active projects.</p>
+          </a>
+        </div>
+      </div>
+      <div class="grid">
+        <a class="tile span-4" href="project.html?id=lotto">
+          <div class="tile__media"><img src="media/lotto-1-poster.jpg" width="1080" height="1920" alt="Lotto creator lacing white sneakers outdoors" loading="lazy"></div>
+          <div class="tile__head"><h3>Lotto brand campaign</h3><span class="tile__price">76K views</span></div>
+          <p>Five-creator footwear campaign whose selected reels ran as brand ads.</p>
+        </a>
+        <a class="tile span-4" href="project.html?id=ai-video">
+          <div class="tile__media"><img src="media/ai-mirror-poster.jpg" width="714" height="1280" alt="Woman wearing gold and pearl jewellery reflected in ornate mirror" loading="lazy"></div>
+          <div class="tile__head"><h3>AI fashion brand films</h3><span class="tile__price">4 films</span></div>
+          <p>Shoot-free vertical films for jewellery, saree styling and product ads.</p>
+        </a>
+        <a class="tile span-4" href="project.html?id=ai-audits">
+          <div class="tile__media tile__media--contain tile__media--audit"><img src="audit-sai-results.jpg" width="1600" height="900" alt="Sai Teerth AI search visibility benchmark metrics slide" loading="lazy"></div>
+          <div class="tile__head"><h3>AI search brand audits</h3><span class="tile__price">3 audits</span></div>
+          <p>Scored visibility audits and fix plans for Sai Teerth, D&amp;B and Wet'nJoy.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process" style="--h: 2" data-moment="pinned-chapters" aria-labelledby="process-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <h2 id="process-h">Process from problem to proof</h2>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step">
+            <h3>Find the product problem first</h3>
+            <p>Start with what people notice right away, like a gym towel slipping onto the floor, and shape the product around fixing it.</p>
+            <figure class="mo-pc__visual"><img src="fin-canva-page-19.jpg" alt="fin. magnetic gym towel and duffel bag product sketches" width="970" height="545" loading="lazy"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Build the working product</h3>
+            <p>Turn loose spreadsheets, briefs and visual cues into working dashboards, looping ad films and live brand pages.</p>
+            <figure class="mo-pc__visual"><img src="dnb-slide-2.png" alt="Dave and Buster's AI visibility audit benchmark summary" width="1280" height="720" loading="lazy"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Measure the brand results</h3>
+            <p>Check reel views, city-by-city AI search answers and page gaps so the next fix relies on proof instead of guesswork.</p>
+            <figure class="mo-pc__visual"><img src="audit-dnb-results.jpg" alt="Dave and Buster's India 43-answer audit across three cities" width="1600" height="900" loading="lazy"></figure>
+          </li>
+        </ol>
+      </div>
+      <div class="mo-pc__visuals frame"></div>
+    </div>
+  </section>
+
+  <section class="section statement" id="approach" data-moment="word-highlight" aria-label="Working approach">
+    <div class="wrap">
+      <p class="t-label">Working approach</p>
+      <p class="mo-wh__text">Two years at The LIT School meant no written exams. Every project had to ship for a real brand, from physical box die-lines to <strong>live tools</strong> teams open every Monday.</p>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="about-h">About and skills. <span class="muted">Strategy through execution.</span></h2>
+          <p>I completed an internship at Think Tree Media in December 2026 and studied CreatorPreneur at The LIT School in Bangalore (2024 to 2026).</p>
+        </div>
+        <ul class="rows">
+          <li><span class="rows__name">Brand and packaging<small>Naming, positioning, structural pack ideas and hang-tag systems</small></span><span class="rows__value">fin., Khel</span></li>
+          <li><span class="rows__name">Creator campaigns<small>Influencer sourcing, briefs and ad-selected short video concepts</small></span><span class="rows__value">Lotto</span></li>
+          <li><span class="rows__name">AI video production<small>Higgsfield and AI-assisted fashion and product films without shoots</small></span><span class="rows__value">4 films</span></li>
+          <li><span class="rows__name">AI audits and tools<small>Search visibility scoring, fix plans and internal team dashboards</small></span><span class="rows__value">ThinkTree</span></li>
+        </ul>
+        <div class="btn-row">
+          <a class="link" href="about.html">Read full background</a>
+        </div>
+      </div>
+      <div class="frame frame--photo span-6 start-7">
+        <img class="frame__img" src="fin-canva-page-11.jpg" width="970" height="545" alt="fin. brand logo and colour pairings across six palettes" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="enquire" aria-labelledby="enquire-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="enquire-h">Brief and contact</h2>
+          <p>Tell me what you are building, where you need an extra hand, or the role you are hiring for. Based in Bangalore and open to remote work.</p>
+        </div>
+        <form class="form" action="mailto:udaylal2005@gmail.com" method="post" enctype="text/plain" data-endpoint="" data-sent="Your message is ready in your email client." novalidate>
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+            <p class="field__error" id="f-name-err" hidden>Write your name so I know who sent the note.</p>
+          </div>
+          <div class="field">
+            <label for="f-email">Your email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">
+            <p class="field__error" id="f-email-err" hidden>Write a valid email address with an @.</p>
+          </div>
+          <div class="field">
+            <label for="f-brief">Project or role</label>
+            <textarea id="f-brief" name="brief" rows="3" required aria-describedby="f-brief-err"></textarea>
+            <p class="field__error" id="f-brief-err" hidden>Write a short line about the project or role.</p>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn--primary" type="submit">Send message<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></button>
+            <a class="link" href="contact.html">Full contact page</a>
+          </div>
+          <p class="form__status" role="status" data-form-status></p>
+          <p class="t-small muted">Replies within one day.</p>
+        </form>
+      </div>
+      <div class="frame frame--photo span-6 start-7">
+        <img class="frame__img" src="audit-sai-plan.jpg" width="1600" height="900" alt="Sai Teerth 90-day AI search implementation plan slide" loading="lazy">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div>
+          <h2 id="close-h">Start a project together</h2>
+          <p class="t-lead">Brand ideas, creator campaigns, AI video and internal tools.</p>
+        </div>
+        <a class="btn btn--primary" href="#enquire">Send a brief<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media"><img src="fin-canva-page-11.jpg" width="970" height="545" alt="fin. brand logo across six colour pairings" loading="lazy"></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span>Uday Lal</a>
+          <p class="footer__lede">Brand, product and AI work from Bangalore.</p>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Work</h3>
+          <ul>
+            <li><a href="project.html?id=fin">fin.</a></li>
+            <li><a href="project.html?id=khel">Khel</a></li>
+            <li><a href="project.html?id=thinktree">ThinkTree OS</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>More work</h3>
+          <ul>
+            <li><a href="project.html?id=lotto">Lotto</a></li>
+            <li><a href="project.html?id=ai-video">AI videos</a></li>
+            <li><a href="project.html?id=ai-audits">AI audits</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="projects.html">All projects</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Connect</h3>
+          <ul>
+            <li><a href="mailto:udaylal2005@gmail.com">Email</a></li>
+            <li><a href="#enquire">Brief form</a></li>
+            <li><a href="contact.html">Contact details</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Uday Lal</span>
+        <span>Bangalore, India</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

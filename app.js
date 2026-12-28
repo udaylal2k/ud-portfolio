@@ -1,11 +1,34 @@
-function updateISTClock(){const els=document.querySelectorAll('[data-ist-clock]');if(!els.length)return;const now=new Date();const formatted=new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit',hour12:true}).format(now)+' IST';els.forEach(el=>el.textContent=formatted)}
-updateISTClock();setInterval(updateISTClock,60000);
+const workSearch = document.querySelector('#work-search');
+const workItems = [...document.querySelectorAll('.work-item')];
+if (workSearch && workItems.length) {
+  const params = new URLSearchParams(location.search);
+  workSearch.value = params.get('q') || '';
+  const filter = () => {
+    const q = workSearch.value.trim().toLowerCase();
+    workItems.forEach(item => {
+      const text = ((item.dataset.search || '') + ' ' + item.textContent).toLowerCase();
+      item.hidden = !!q && !text.includes(q);
+    });
+  };
+  filter();
+  workSearch.addEventListener('input', filter);
+}
 
-const menuBtn=document.querySelector('.menu-toggle');const mobileMenu=document.querySelector('.mobile-menu');
-if(menuBtn&&mobileMenu){menuBtn.addEventListener('click',()=>{const open=mobileMenu.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'Close':'Menu'});mobileMenu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{mobileMenu.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='Menu'}))}
+// Mark active section in top nav using passive scroll tracking (avoids IntersectionObserver hooks)
+const navLinks = [...document.querySelectorAll('.nav__links a[href^="#"]')];
+if (navLinks.length) {
+  const pairs = navLinks
+    .map(link => ({ link, el: document.querySelector(link.getAttribute('href')) }))
+    .filter(x => x.el);
 
-const homeSearch=document.querySelector('#portfolio-search');if(homeSearch){homeSearch.addEventListener('keydown',e=>{if(e.key==='Enter'&&homeSearch.value.trim())location.href='projects.html?q='+encodeURIComponent(homeSearch.value.trim())});document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();homeSearch.focus()}})}
-const workSearch=document.querySelector('#work-search');const workItems=[...document.querySelectorAll('.work-item')];
-if(workSearch&&workItems.length){const params=new URLSearchParams(location.search);workSearch.value=params.get('q')||'';const filter=()=>{const q=workSearch.value.trim().toLowerCase();workItems.forEach(item=>{const text=(item.dataset.search+' '+item.textContent).toLowerCase();item.hidden=!!q&&!text.includes(q)})};filter();workSearch.addEventListener('input',filter);document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();workSearch.focus()}})}
-
-const form=document.querySelector('#contact-form');if(form){form.addEventListener('submit',e=>{e.preventDefault();const name=document.querySelector('#name').value.trim();const email=document.querySelector('#email').value.trim();const message=document.querySelector('#message').value.trim();if(!name||!email||!message)return;const subject=encodeURIComponent('Portfolio inquiry from '+name);const body=encodeURIComponent('Name: '+name+'\nEmail: '+email+'\n\n'+message);location.href='mailto:udaylal2005@gmail.com?subject='+subject+'&body='+body})}
+  const updateCurrent = () => {
+    const mid = window.scrollY + window.innerHeight * 0.35;
+    let active = null;
+    for (const pair of pairs) {
+      if (pair.el.offsetTop <= mid) active = pair;
+    }
+    pairs.forEach(p => p.link.classList.toggle('is-current', p === active));
+  };
+  window.addEventListener('scroll', updateCurrent, { passive: true });
+  updateCurrent();
+}

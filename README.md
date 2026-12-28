@@ -1,10 +1,10 @@
 # Uday Lal Portfolio
 
-Personal portfolio built with plain HTML, CSS, and JavaScript. The visual direction borrows the clear search-first structure of Me Online and uses custom layouts, copy, and CSS-built project placeholders.
+Personal portfolio built with plain HTML, CSS, and JavaScript. Its home and work pages closely follow the Me Online reference layout, with Uday's own copy, searchable projects, and project image placeholders.
 
 ## Pages
 
-- `index.html` — portfolio home, search, featured work, and contact paths
+- `index.html` — full-screen hero, search, project shortcuts, and contact paths
 - `projects.html` — searchable project index with image and portrait placeholders
 - `about.html` — background and experience
 - `contact.html` — contact details and email draft form
